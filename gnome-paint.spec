@@ -14,6 +14,11 @@ Patch0:		gnome-paint.packaging.patch
 Patch1:		debian-612470-handle-urls.patch
 Patch2:		lp-757607-crash-in-toolbar.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:  intltool gtk2-devel desktop-file-utils
 Requires:       hicolor-icon-theme
 
